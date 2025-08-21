@@ -1,0 +1,52 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    margin: 0 auto; 
+}
+.navbar img{
+    width: 300px;
+}
+.navbar ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+/* Section 1 */
+.section1{
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.section1 img{
+    width: 40px;
+}
+.section1 h1{
+    font-size: 37px;
+    color: #00a892;
+}
+.section1 div{
+    display: flex;
+    gap: 15px;
+}
+
+/* Section 2 */
+.section2{
+    width: 70%;
+    margin: 50px auto;
+    
+    display: flex;
+    justify-content: space-between;
+}
+.card{
+    
+    width: 30%;
+    height: 350px;
+    background-color: red;
+    border-radius: 20px;
+}
